@@ -1,0 +1,6 @@
+data/
+__pycache__/
+mockapp/fixtures.json
+.DS_Store
+.venv/
+.claude/

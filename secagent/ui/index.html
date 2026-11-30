@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probe</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="by">NordNeuron</span> Probe <span class="sub">authorized security testing</span></div>
+  <div class="top-right">
+    <span id="model" class="pill"></span>
+    <button id="stop-all" class="stop" title="Stops every run at once and refuses new requests">Stop everything</button>
+  </div>
+</header>
+<div class="layout">
+  <aside>
+    <h2>Targets</h2>
+    <ul id="targets" class="targets"></ul>
+    <div class="add">
+      <button id="add-new" class="primary">New target…</button>
+      <h2 class="examples">Examples</h2>
+      <button id="add-mock">Add the mock app</button>
+      <button id="add-qwen">Add Qwen Chat</button>
+    </div>
+  </aside>
+  <main id="main"></main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>
